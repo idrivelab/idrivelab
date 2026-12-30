@@ -39,3 +39,14 @@ Interested in following the project or discussing future testing? Contact us on 
 ---
 
 Niezależna inicjatywa hobbystyczna, niezwiązana z BMW AG. | Independent hobby project; not affiliated with BMW AG.
+
+
+## ☕ Wesprzyj projekt / Support the project
+
+Jeśli chcesz pomóc nam w rozwoju iDrive Lab, możesz dobrowolnie wesprzeć zakup części, prototypowanie i testy.
+
+If you would like to help iDrive Lab grow, you can voluntarily support components, prototyping and testing.
+
+[☕ Wesprzyj iDrive Lab / Support iDrive Lab on Buy Me a Coffee](https://buymeacoffee.com/idrivelab)
+
+Wsparcie nie jest zakupem firmware’u ani obietnicą wydania. / Support is not a firmware purchase or a promise of release.
